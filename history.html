@@ -4,73 +4,122 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>History</title>
+
     <style>
+        @keyframes spin {
+            100% {
+                transform: rotate(360deg);
+            }
+        
+        }
         @keyframes fadein {
             100% {
-                opacity: 1;
+                opacity: 100%;
             }
         }
         body {
-            color: white;
             background-color: black;
-            font-size: 2rem;
+            font-size: 1.5rem;
+            color: white;
             font-family: "Roboto", sans-serif;
-            opacity: 0;
-            animation-name: fadein;
-            animation-duration:0.6s;
-            animation-fill-mode: forwards;
+        }
+        #ite {
+            background-color: black;
+            font-size: 1.5rem;
+            color: white;
+            font-style: italic;
+        }
+        big {
+            font-size: 3rem;
+            font-style: bold;
+        }
+        #format {
+            display: flex;
+            flex-direction: row;
+        }
+        .navbutton {
+            appearance: none;
+            border: none;
+            font-family: inherit;
+            font-size :1rem;
+            height: 25px;
+            width: 100px;
+            color: white;
+            margin-right: 3vw;
+            background-color: black;
+            transition: background-color 0.2s, color 0.2s;
+        }
+        .navbutton:hover {
+            appearance: none;
+            border: none;
+            font-family: inherit;
+            font-size :1rem;
+            height: 25px;
+            width: 100px;
+            background-color: white;
+            color: black;
+            margin-right: 3vw;
+        }
+        #gimmick {
+            height: 100px;
+            width: 100px;
+            background-image: url("Insane_Face.png");
+            position: fixed;
+            opacity: 50%;
+            margin-left: 90vw;
+            margin-top: 90vh;
+            transition: background-image 0.2s;
+            animation: spin 2s linear infinite;
+        }
+        #gimmick:hover {
+            height: 100px;
+            width: 100px;
+            background-image: url("Extreme_Demon_Face.png");
+            position: fixed;
+            opacity: 50%;
+            margin-left: 90vw;
+            margin-top: 90vh;
+            animation: spin 2s linear infinite;
         }
         #box {
-            height: 100vh;
+            height: 145vh;
             width: 90vw;
-            font-size: 1.5rem;
-            border-style: solid;
-            border-color: white;
-            border-width: 10px;
-            position: absolute;
-            display: flex;
-            justify-content: flex-start;
-        }
-        #box5 {
-            width:150px;
-            height:50px;
-            display: flex;
-            justify-content: center;
-            position: relative;
-        }
-        #box5:hover { 
-            width:150px;
-            height:50px; 
             border-style: solid;
             border-color: white;
             border-width: 5px;
-            position: relative;
         }
-        #box6 {
-            width:500px;
-            height: 200px;
-            align-content: flex-start;
-        }
+
     </style>
 </head>
 <body>
-     <h1>History</h1>
-    <div id="box6">
-        <div id="box5">
-            <a href="index.html">Home</a>
+    <div id="format">
+        <button class="navbutton" type="button" onclick="location.href='index.html'">JohnWaveInc</button>
+            <div id="format">
+        <button class="navbutton" type="button" onclick="location.href='Shop.html'">Shop</button>
+        <button class="navbutton" type="button" onclick="location.href='History.html'">History</button>
+    </div>
+    </div>
+    <div id="gimmick"></div>
+    <h1 id="big">JohnWaveInc</h1>
+    <div id="box">
+        <div id="format">
+            <img src="Joe_Metri_Dash.png" width ="80%" height ="80%">
+            <p>John G Wave, also known as JGW was born on November 9 1970 and is the son of Joe Metri Dash (Father) and Robert Topala (Mother). During his childhood days, he was considered to be quite a genius on the levels of Shon Ship and Cory Cuber. At 18 months old, he could read college level sentences, at 5 he understood math levels above even his father who he was extraordinary at (he did make GEOMETRY Dash after all). And at 12, they put him through a series of multiple iq tests, and got an estimated score of 243. There was no doubt that Wave was gonna be one of the biggest minds of the 20th century, the only question in everyone's head was what he would be using his brainpower for.</p>
         </div>
-        <div id="box5">
-            <a href="history.html">History</a>
+        <div id="format">
+            <p>In 1990, Joe Metri Dash thought of the idea of making a rage platformer game named after him (Codename: Geometry Dash) with the intention of sharing his heartbreaking prison story where he had to jump over certain obstacles like spikes and clubstep monsters. The game was in development for about 4 years until its initial release on August 13th 1994, available on platforms like PC, Playstation, and the Calculator. The game was an instant hit, and became popular overnight, so much that they made the first annual game awards in 1995 just to give all the rewards to Joe.</p>
+            <img src="JMD_Game_Awards.jpg" width="40%" height="40%">
         </div>
-        <div id="box5">
-            <a href="Register.html">Register</a>
-            </div>
-        <div id="box5">
-            <a href="Shop.html">Shop</a>
+        <div id="format">
+            <p>That fame wouldn’t last for long though, as Joe Metri Dash did suffer from Schizophrenia and PTSD from his time in prison, which was detrimental to his health, which led to his eventual death in 1999 surprisingly due to unknown complications. Some would theorize that he was killed by the feds, and that they secretly planted a chip in his brain in 1995 since he shortly went missing for a while after the game awards. He left a final note on his fridge that said this.</p>
+        </div>
+        <div id="format">
+            <p id="ite">NOTE: “If you have found this note, I am dead, and before you sorrow about my demise, just know that it wasn't me that caused my death. I remember being in a small room smothered in blood, like a bloodbath filled with Demon like figures in hoods, like extreme demons. The last thing I remember on that day was one of them going close up to my face and saying ‘this is what GRIEF feels like’ before pulling out a scalpel. All I know is that everything after that was a blur, and my health has gotten worse since then. I can’t control what they’re doing to me, so I’ll have to put measures into my own hands. Just to let you know that I’ve given ownership of Geometry Dash to my intelligent son John Wave, who was transported into a hidden bunker.</p>
+        </div>
+        <div id="format">
+            <img src="John_Wave_Trials1.jpg">
+            <p>As soon as John Wave took ownership of Geometry Dash he immediately made his presence known with the creation of the revolutionary wave gamemode. And to test people skills on the wave gamemode, he made a level known as “John Wave Trials”. The gamemode was an instant hit as well, and level was considered impossible even to many pro players, only to be beaten by Wave, making it the top -1 silent extreme demon. It wasn’t until decades later in 2026 when Michael Matarazzo (otherwise known as DoggieGMD) would become the first victor, taking about 7.2M attempts with the use of Click Between Frames, and Lag Switcher.</p>
         </div>
     </div>
-     <div id="box">John G Wave, also known as JGW was born on November 9 1970 and is the son of Joe Metri Dash (Father) and Robert Topala (Mother). During his childhood days, he was considered to be quite a genius on the levels of Shon Ship and Cory Cuber. At 18 months old, he could read college level sentences, at 5 he understood math levels above even his father who he was extraordinary at (he did make GEOMETRY Dash after all). And at 12, they put him through a series of multiple iq tests, and got an estimated score of 243. There was no doubt that Wave was gonna be one of the biggest minds of the 20th century, the only question in everyone's head was what he would be using his brainpower for.
-        <img src="file:///C:/Users/Webdesign/Pictures/Screenshots/JOEMETRIDASH.png">
-     </div>
 </body>
 </html>

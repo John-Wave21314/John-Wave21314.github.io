@@ -38,6 +38,33 @@
             animation-duration:0.6s;
             animation-fill-mode: forwards;
         }
+        .navbutton {
+            appearance: none;
+            border: none;
+            font-family: inherit;
+            font-size :1rem;
+            height: 25px;
+            width: 100px;
+            color: white;
+            margin-right: 3vw;
+            background-color: black;
+            transition: background-color 0.2s, color 0.2s;
+        }
+        .navbutton:hover {
+            appearance: none;
+            border: none;
+            font-family: inherit;
+            font-size :1rem;
+            height: 25px;
+            width: 100px;
+            background-color: white;
+            color: black;
+            margin-right: 3vw;
+        }
+        #format {
+            display: flex;
+            flex-direction: row;
+        }
         #box1 {
             height: 20vw;
             width: 30vw;
@@ -66,20 +93,15 @@
     </style>
 </head>
 <body>
+    <div id="format">
+        <button class="navbutton" type="button" onclick="location.href='index.html'">JohnWaveInc</button>
+            <div id="format">
+        <button class="navbutton" type="button" onclick="location.href='index.html'">Shop</button>
+        <button class="navbutton" type="button" onclick="location.href='history.html'">History</button>
+        <button class="navbutton" type="button" onclick="location.href='Register.html'">JOB</button>
+    </div>
+    </div>
     <h1>Register for JohnWaveInc!</h1>
-    <div id="box6">
-        <div id="box5">
-            <a href="index.html">Home</a>
-        </div>
-        <div id="box5">
-            <a href="history.html">History</a>
-        </div>
-        <div id="box5">
-            <a href="Register.html">Register</a>
-            </div>
-        <div id="box5">
-            <a href="Shop.html">Shop</a>
-        </div>
     </div>
     <div id="box">
         <p>Reasons why you should work for us: You get paid 1 million dollars per nanosecond and our job requires no lengthy acedmic requirements other than beating an extreme demon</p>

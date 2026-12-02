@@ -6,6 +6,11 @@
     <title>Document</title>
 
     <style>
+        @keyframes spin {
+            100% {
+                transform: rotate(360deg);
+            }
+        }
         body {
             background-color: black;
             font-size: 1.5rem;
@@ -51,6 +56,18 @@
             opacity: 50%;
             margin-left: 90vw;
             margin-top: 90vh;
+            transition: height 0.2, width 0.2, background-image 0.2s;
+            animation: spin 2s linear infinite;
+        }
+        #gimmick:hover {
+            height: 150px;
+            width: 50px;
+            background-image: url("Extreme_Demon_Face.png");
+            position: fixed;
+            opacity: 50%;
+            margin-left: 90vw;
+            margin-top: 90vh;
+            animation: spin 2s linear infinite;
         }
     </style>
 </head>
